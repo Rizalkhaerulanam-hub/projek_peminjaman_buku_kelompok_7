@@ -11,7 +11,7 @@
 ---
 # 📚 Sistem Perpustakaan Digital
 
-https://perpustakaan-kelompok7.streamlit.app/
+https://ruangpustaka.my.id
 
 ## UML Class Diagram
 
